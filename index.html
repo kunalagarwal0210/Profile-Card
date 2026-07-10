@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="profile-card" aria-labelledby="profile-title">
+        <button class="theme-toggle" id="themeToggle" aria-pressed="false">
+          Toggle dark mode
+        </button>
+
+        <header class="profile-header">
+          <img src="https://via.placeholder.com/120" alt="Profile photo" class="avatar" />
+          <div>
+            <h1 id="profile-title">Kunal Agarwal</h1>
+            <p class="subtitle">PM learning about accessible UI and modern design.</p>
+          </div>
+        </header>
+
+        <div class="profile-bio">
+          <p>
+            I am learning to build clean, responsive interfaces using HTML, CSS, and JavaScript. I enjoy
+            crafting accessible experiences with smooth interactions and thoughtful details.
+          </p>
+        </div>
+
+        <div class="social-links" aria-label="Social links">
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow on Twitter">
+            <span aria-hidden="true">🐦</span>
+            <span class="link-text">Twitter</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Connect on LinkedIn">
+            <span aria-hidden="true">💼</span>
+            <span class="link-text">LinkedIn</span>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="View GitHub profile">
+            <span aria-hidden="true">🐙</span>
+            <span class="link-text">GitHub</span>
+          </a>
+        </div>
+
+        <section class="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>Learning Coding Basics</h3>
+              <p>Building foundational skills in HTML, CSS, and JavaScript through hands-on practice and real-world examples.</p>
+            </article>
+            <article class="project-card">
+              <h3>Learn to Ship Using AI</h3>
+              <p>Exploring how AI tools can accelerate development workflows and help deliver better products faster.</p>
+            </article>
+            <article class="project-card">
+              <h3>Be Future Ready</h3>
+              <p>Staying ahead of the curve by learning modern technologies and best practices for tomorrow's web.</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
